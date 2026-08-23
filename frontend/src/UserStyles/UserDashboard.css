@@ -90,7 +90,7 @@
  
 @media (max-width: 1400px) and (min-width: 781px) {
   .profile-header {
-    right: 26px;
+    right: 20px;
     margin-right: 0;
   }
 
@@ -103,7 +103,7 @@
   .profile-header {
     position: fixed;
     top: 0;
-    right: 42px;
+    right: 50px;
     height: 4rem;
     width: 32px;
     max-width: 32px;
