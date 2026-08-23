@@ -10,7 +10,7 @@ const Footer = () => {
         <div className='footer-section contact'>
             <h3>Contact Us</h3>
             <p><Phone fontSize='small'/> Phone: 9818696064</p>
-            <p><Mail fontSize='small'/> Email: asmidayal15@gmail.com</p>
+            <p><Mail fontSize='small'/> Email: ami15@gmail.com</p>
         </div>
         {/*section2*/}
         <div className='footer-section social'>

@@ -50,6 +50,7 @@ export const beautyHelperChat = handleAsyncErrors(async (req, res, next) => {
     });
   }
 
+
   const catalog = formatProductsForLLM(candidates);
 
   const ai = new GoogleGenAI({
@@ -62,8 +63,8 @@ You are LeaBeauty's beauty shopping assistant.
 Rules:
 - Recommend ONLY products from the catalog JSON below.
 - Never invent products.
-- Pick 1 to 3 best products.
-- Explain why each fits the user's request.
+- Pick 1 to 2 best products.
+- Explain why each fits in 1 to 2 line max the user's request.
 - Mention price in INR.
 - Works for all categories: Lips, Eyes, Face, Nails.
 

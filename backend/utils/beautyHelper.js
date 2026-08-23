@@ -76,7 +76,7 @@ export function parseBeautyIntent(message = '') {
   };
 }
 
-export async function fetchCandidateProducts({ categories, occasion, maxPrice, limit = 25 }) {
+export async function fetchCandidateProducts({ categories, occasion, maxPrice, limit = 8 }) {
   const query = { stock: { $gt: 0 } };
 
   if (categories.length > 0) {
