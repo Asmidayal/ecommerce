@@ -172,7 +172,7 @@
   font-size: 1rem;
   color: var(--text-primary);
 } 
-    .navbar-icons {
+   /* .navbar-icons {
       gap: 0.75rem;
       flex-shrink:0;
       width:auto;
@@ -182,7 +182,22 @@
     .navbar-hamburger {
       display: block;
       margin-left: 1rem;
-    }
+    }*/
+    .navbar-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: auto;
+  flex-shrink: 0;
+  margin-right: 0;
+}
+.navbar-hamburger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+  z-index: 1003;
+}
   
     .navbar-links.active li {
       padding: 0.5rem 0;
