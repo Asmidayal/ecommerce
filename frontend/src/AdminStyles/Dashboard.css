@@ -203,19 +203,32 @@
     font-family :'Poppins','Inter',sans-serif;
    
   }
-  @media (max-width: 768px) {
+ @media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+    padding-top: 4.5rem;
+  }
+
   .sidebar {
     width: 100%;
     height: auto;
     position: relative;
     top: 0;
-    padding: 12px;
+    padding: 16px 12px;
+  }
+
+  .sidebar .logo {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    color: white;
   }
 
   .main-content {
     margin-left: 0;
-    margin-top: 70px;
+    margin-top: 0;
     padding: 16px;
+    width: 100%;
   }
 
   .stats-grid {
@@ -244,12 +257,6 @@
 
   .chart-box .recharts-responsive-container {
     min-height: 280px !important;
-  }
-
-  .sidebar .logo {
-    font-size: 1.1rem;
-    margin-bottom: 12px;
-    padding-bottom: 10px;
   }
 
   .nav-section a {
