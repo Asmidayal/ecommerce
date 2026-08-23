@@ -176,6 +176,7 @@
       gap: 0.75rem;
       flex-shrink:0;
       width:auto;
+      margin-right:82px;
     }
   
     .navbar-hamburger {

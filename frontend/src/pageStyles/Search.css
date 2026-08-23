@@ -38,7 +38,7 @@
   border: none !important;
 }
 .search-icon .MuiSvgIcon-root {
-  color: #fff;
+  color: var(--text-primary);
   font-size: 1.5rem;
 
 }
