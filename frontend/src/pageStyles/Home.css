@@ -29,12 +29,36 @@
     padding: 0 3rem;
     margin: 0 auto;
 }
-  
+
 @media (max-width: 900px) {
+  .home-product-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
+
+  .home-heading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-product-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .home-container {
+    padding: 1rem;
+    margin-top: 4rem;
+  }
+}
+  
+/*@media (max-width: 900px) {
   .home-product-container {
     display: flex;
     flex-wrap: wrap;
     gap: 7rem;
 }
   
-}
+}*/

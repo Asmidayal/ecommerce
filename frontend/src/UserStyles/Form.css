@@ -163,6 +163,16 @@
     .update-container{
       margin-top:60px;
     }
+    .form-content {
+  width: 100%;
+  max-width: 100%;
+  min-height: auto;
+  padding: 16px;
+}
+
+.container {
+  padding: 12px;
+}
   }
   
 

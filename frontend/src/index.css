@@ -30,10 +30,17 @@ a {
 a:focus:not(:focus-visible) {
     outline: none;
 }
+
+img{
+  max-width: 100%;
+  height: auto;
+}
 html, body {
   margin: 0;
   padding: 0;
   min-height: 100vh;
+  overflow-x: hidden;
+  max-width: 100%;
   color: var(--text-primary);
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 background-color: #FAF9FF; 

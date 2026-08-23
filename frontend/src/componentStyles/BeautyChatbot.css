@@ -144,3 +144,18 @@
   opacity: 0.6;
   cursor: not-allowed;
 }
+@media (max-width: 480px) {
+  .beauty-chat-toggle {
+    right: 12px;
+    bottom: 12px;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .beauty-chat-window {
+    right: 12px;
+    left: 12px;
+    width: auto;
+    bottom: 72px;
+  }
+}
