@@ -38,7 +38,6 @@ img{
 html, body {
   margin: 0;
   padding: 0;
-  min-height: 100vh;
   overflow-x: hidden;
   max-width: 100%;
   color: var(--text-primary);
@@ -53,5 +52,5 @@ background-color: #FAF9FF;
     radial-gradient(at 0% 100%, #FAF8FF 0px, transparent 60%),
     radial-gradient(at 100% 100%, #F4EEFF 0px, transparent 60%);
   /* Keeps the glow centered fixed on the screen while scrolling */
-  background-attachment: fixed; 
+   
 }
