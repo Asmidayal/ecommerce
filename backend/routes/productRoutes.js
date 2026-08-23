@@ -1,5 +1,5 @@
 import express from 'express';
-import { createProducts, getAllProducts,updateProduct,deleteProduct,getSingleProduct,adminGetProduct, createReviewForProduct, getProductReviews, deleteReview } from '../controller/productcontroller.js';
+import { createProducts, getAllProducts,updateProduct,deleteProduct,getSingleProduct,adminGetProduct, createReviewForProduct, getProductReviews, deleteReview } from '../controller/productController.js';
 import { VerifyUserAuth } from '../middlewares/userAuth.js';
 import { roleBasedAccess } from '../middlewares/userAuth.js';
 const router = express.Router(); //handle http requests
