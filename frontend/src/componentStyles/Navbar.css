@@ -207,13 +207,14 @@
     outline: 2px solid var(--primary-main);
     outline-offset: 2px;
   }
-  @media (min-width: 769px) {
-  .navbar-container {
-    padding-right: 180px;
+@media (min-width: 769px) {
+  .navbar-icons {
+    width: auto;
+    margin-right: 150px;
+    gap: 1rem;
   }
 
-  .navbar-links {
-    margin-right: 20px;
+  .navbar-links ul {
+    gap: 1.5rem;
   }
 }
-  
