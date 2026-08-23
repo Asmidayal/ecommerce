@@ -119,6 +119,23 @@
     min-height: 100vh;
     width: 100%;
   }
+  /* Center auth card horizontally on desktop when both classes are on same div */
+
+/* Auth pages: outer wrapper only centers — no tall white box */
+.form-container.container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  height: auto;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
   .update-container{
     display: flex;
     justify-content: center;

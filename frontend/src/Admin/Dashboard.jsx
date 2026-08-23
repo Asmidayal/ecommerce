@@ -121,7 +121,7 @@ const totalReviews=products.reduce((acc,product)=>acc+(product.reviews.length||0
     <div className='chart-section'>
         <div className='chart-box'>
             <h3>Revenue Overview</h3>
-            <ResponsiveContainer width="100%" aspect={4}>
+            <ResponsiveContainer width="100%"  height={280}>
                 <LineChart data={revenueData} margin={{top:5,right:30,left:20,bottom:25}}>
                     <CartesianGrid strokeDasharray="3 3"/>
                     <XAxis dataKey="month"/>

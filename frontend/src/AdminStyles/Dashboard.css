@@ -204,6 +204,60 @@
    
   }
   @media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0;
+    padding: 12px;
+  }
+
+  .main-content {
+    margin-left: 0;
+    margin-top: 70px;
+    padding: 16px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stat-box {
+    padding: 16px;
+  }
+
+  .social-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-section {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .chart-box {
+    min-height: 320px;
+    padding: 12px;
+    margin-top: 12px;
+  }
+
+  .chart-box .recharts-responsive-container {
+    min-height: 280px !important;
+  }
+
+  .sidebar .logo {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+  }
+
+  .nav-section a {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+}
+  /*@media (max-width: 768px) {
     .sidebar {
       width: 100%;
       height: auto;
@@ -221,4 +275,4 @@
     .social-stats {
       grid-template-columns: 1fr;
     }
-  }
+  }*/

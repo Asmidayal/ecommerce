@@ -93,29 +93,48 @@
 @media (max-width: 780px) {
   .profile-header {
     top: 8px;
-    right: 8px;
+    right: 52px;
     margin-right: 0;
     padding: 4px 8px;
+    z-index: 1001;
+    max-width: 130px;
   }
 
   .profile-avatar {
-    width: 36px;
-    height: 36px;
-    margin-right: 0;
+    width: 32px;
+    height: 32px;
+    margin-right: 6px;
   }
 
   .profile-name {
-    display: none; /* hide name on mobile — avatar only */
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 75px;
   }
 
   .menu-options {
     top: 52px;
     right: 8px;
     width: 160px;
+    background-color: var(--bg-primary);
+    box-shadow: var(--shadow-md);
   }
 }
 
-/*@media (max-width: 1400px) {
+
+  .menu-options {
+    top: 52px;
+    right: 8px;
+    width: 160px;
+  }
+
+
+@media (max-width: 1400px) {
   
     .profile-header {
         right: -50px;
@@ -147,4 +166,4 @@
     
   
     
-  }*/
+  } 
