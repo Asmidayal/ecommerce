@@ -54,9 +54,3 @@ background-color: #FAF9FF;
   /* Keeps the glow centered fixed on the screen while scrolling */
    
 }
-@media (max-width: 768px) {
-  html, body {
-    background-color: var(--bg-primary);
-    background-image: none;
-  }
-}

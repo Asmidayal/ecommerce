@@ -53,7 +53,7 @@ function UserDashboard  ({user})  {
   return (
     <>
     <div className={`overlay ${menuVisible?'show':''}`}onClick={toggleMenu} ></div>
-    <div className='dashboard-container'>
+    <div className='user-profile-widget'>
         <div className='profile-header' onClick={toggleMenu}>
             <img src={user.avatar.url?user.avatar.url:'./images/sun.jpeg'} alt='Profile Picture' className='profile-avatar'></img>
             <span className='profile-name'> {user.name||'User'}</span>
